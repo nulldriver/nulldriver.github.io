@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="nulldriver — Projects and tools" />
+  <title>nulldriver</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #121722;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f3f6fc;
+      --muted: #9aa6be;
+      --accent: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: radial-gradient(circle at 50% -10%, #1b2336 0%, var(--bg) 62%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      width: 100%;
+      max-width: 560px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.85rem;
+      letter-spacing: -0.03em;
+    }
+    p.lead {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .card {
+      display: block;
+      padding: 18px 20px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: inherit;
+      text-decoration: none;
+      transition: border-color 0.16s ease, transform 0.14s ease;
+    }
+    .card:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+    .card-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .card-title span {
+      color: var(--accent);
+      font-size: 0.9rem;
+    }
+    .card-desc {
+      margin: 6px 0 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>nulldriver</h1>
+      <p class="lead">Open-source projects &amp; web tools</p>
+    </header>
+
+    <a class="card" href="https://fretflow.nulldriver.com">
+      <div class="card-title">FretFlow <span>→</span></div>
+      <p class="card-desc">Interactive 6-string guitar fretboard note trainer up to the 12th fret with momentary random flash drills and bidirectional quizzes.</p>
+    </a>
+  </main>
+</body>
+</html>
